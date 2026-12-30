@@ -16,4 +16,9 @@ runs:
 
     - name: 🚀 Run Biome CI
       shell: bash
-      run: biome ci --files-ignore-unknown=true .
+      run: |
+        CONFIG_ARG=""
+        if [ -f ".biome.json" ]; then
+          CONFIG_ARG="--config-path=.biome.json"
+        fi
+        biome ci $CONFIG_ARG --files-ignore-unknown=true .
