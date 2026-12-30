@@ -81,6 +81,12 @@ jobs:
             configs:
               - '**.xml'
               - '**.json'
+            typescript:
+              - '**.ts'
+              - '**.tsx'
+              - '**.js'
+              - '**.jsx'
+              - 'biome.json'
 
   validate:
     name: 🧹 Validation
