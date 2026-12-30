@@ -86,7 +86,6 @@ jobs:
               - '**.tsx'
               - '**.js'
               - '**.jsx'
-              - 'biome.json'
 
   validate:
     name: 🧹 Validation
