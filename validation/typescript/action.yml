@@ -21,4 +21,4 @@ runs:
         if [ -f ".biome.json" ]; then
           CONFIG_ARG="--config-path=.biome.json"
         fi
-        biome ci $CONFIG_ARG --files-ignore-unknown=true --include="**/*.{ts,tsx,js,jsx,mts,cts,mjs,cjs}"
+        biome ci $CONFIG_ARG --files-ignore-unknown=true .
