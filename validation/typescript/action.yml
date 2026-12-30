@@ -1,0 +1,19 @@
+name: 🧹 Validate TypeScript / JavaScript
+description: Run Biome linter and formatter check
+
+inputs:
+  token:
+    description: GitHub Token
+    required: false
+
+runs:
+  using: composite
+  steps:
+    - name: 📦 Setup Biome
+      uses: biomejs/setup-biome@v2
+      with:
+        version: latest
+
+    - name: 🚀 Run Biome CI
+      shell: bash
+      run: biome ci --files-ignore-unknown=true .
